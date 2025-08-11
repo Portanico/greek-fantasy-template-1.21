@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "greekfantasy",
+	"version": "${version}",
+	"name": "Greek Fantasy",
+	"description": "This is a mod in which cool stuff from Greek Myths collide with cool stuff from fantasy books",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/greekfantasy/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.jimmy.greekfantasy.GreekFantasy"
+		],
+		"fabric-datagen": [
+			"net.jimmy.greekfantasy.GreekFantasyDataGenerator"
+		],
+		"client": [
+			"net.jimmy.greekfantasy.GreekFantasyClient"
+		]
+	},
+	"mixins": [
+		"greekfantasy.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
