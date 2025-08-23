@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "greekfantasy:raw_ravenite_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "greekfantasy:raw_ravenite"
+  }
+}

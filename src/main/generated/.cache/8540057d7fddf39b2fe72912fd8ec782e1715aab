@@ -1,0 +1,4 @@
+// 1.21	2025-08-23T14:47:49.473406	Greek Fantasy/Tags for minecraft:block
+a249c46329a41538f49a564e1f14338aaf1be5a0 data/greekfantasy/tags/block/needs_ravenite_tool.json
+55220e54ed77bc398b3bcda771381a69cfba181b data/minecraft/tags/block/needs_diamond_tool.json
+55220e54ed77bc398b3bcda771381a69cfba181b data/minecraft/tags/block/mineable/pickaxe.json

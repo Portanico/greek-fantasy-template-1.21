@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ravenite_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "greekfantasy:ravenite_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:ravenite_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ravenite_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:ravenite_block"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "greekfantasy:dragon_scales"
+    },
+    {
+      "item": "greekfantasy:raw_ravenite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "greekfantasy:ravenite_ingot"
+  }
+}

@@ -1,0 +1,10 @@
+// 1.21	2025-08-23T14:47:49.4738	Greek Fantasy/Tags for minecraft:item
+f5ec7ddd530de44aab15bf94a325019af0233f19 data/minecraft/tags/item/pickaxes.json
+5f8ae4598e1d24643c3cc1440d0783be23d5207c data/minecraft/tags/item/shovels.json
+9fc6433218adad39848dc48e743c907bc07d0c9b data/minecraft/tags/item/swords.json
+a7683d5b6e8c65927d76922bb55465d1a15988f4 data/minecraft/tags/item/enchantable/mining.json
+926fe86103244f3de9eb742faae96b53d826e519 data/minecraft/tags/item/axes.json
+2bf3a7eafd69c022433bc4f2776944d90e7c7cbf data/minecraft/tags/item/enchantable/fire_aspect.json
+4ab77d6644c00991ef8810ac478de2d0fd55face data/minecraft/tags/item/trimmable_armor.json
+9fc6433218adad39848dc48e743c907bc07d0c9b data/minecraft/tags/item/enchantable/sword.json
+7e12fcab1ed406bc1a6be874be044c560965e8e1 data/minecraft/tags/item/hoes.json
