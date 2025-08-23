@@ -1,0 +1,34 @@
+{
+  "item.greekfantasy.ravenite_ingot": "Ravenite Ingot",
+  "item.greekfantasy.raw_ravenite": "Raw Ravenite",
+  "item.greekfantasy.dragon_scales": "Dragon Scales",
+  "item.greekfantasy.razor_paper": "Razor Paper",
+  "item.greekfantasy.moly": "Moly",
+
+  "item.greekfantasy.ravenite_sword": "Ravente Sword",
+  "item.greekfantasy.ravenite_pickaxe": "Ravente Pickaxe",
+  "item.greekfantasy.ravenite_axe": "Ravente Axe",
+  "item.greekfantasy.ravenite_shovel": "Ravente Shovel",
+  "item.greekfantasy.ravenite_hoe": "Ravente Hoe",
+
+  "item.greekfantasy.odysseus_bow": "Odysseus' Bow",
+
+  "item.greekfantasy.ravenite_helmet": "Ravente Helmet",
+  "item.greekfantasy.ravenite_chestplate": "Ravente Chestplate",
+  "item.greekfantasy.ravenite_leggings": "Ravente Leggings",
+  "item.greekfantasy.ravenite_boots": "Ravente Boots",
+
+  "item.greekfantasy.netherite_horse_armor": "Netherite Horse Armor",
+
+  "block.greekfantasy.ravenite_block": "Block of Ravenite",
+  "block.greekfantasy.raw_ravenite_block": "Block of Raw Ravenite",
+  "block.greekfantasy.ravenite_ore": "Ravenite Ore",
+  "block.greekfantasy.ravenite_deepslate_ore": "Ravenite Deepslate Ore",
+
+  "effect.greekfantasy.void": "Void",
+
+  "item.greekfantasy.potion.effect.void_potion": "Void Potion",
+
+  "itemgroup.greekfantasy.fantasy_additions": "Fantasy Additions",
+  "itemgroup.greekfantasy.greek_additions": "Greek Additions"
+}
